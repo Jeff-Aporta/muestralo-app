@@ -1,3 +1,6 @@
+> [!WARNING]
+> **DEPRECADO.** Este repo ya no se mantiene. Usa [muestralo-v2](https://github.com/Jeff-Aporta/muestralo-v2).
+
 # muestralo-app — molde generador de sitios
 
 Plantilla oficial de **Muéstralo** para sitios públicos de empresas. No es una app para desplegar tal cual: es el **molde** del que nace el repo independiente de cada empresa cliente.
